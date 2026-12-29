@@ -6,9 +6,6 @@ Current research: sub-resolution sensing and parameter identifiability, statisti
 Previous research: gravitational-wave astrophysics, scientific data pipelines, generative neural networks.
 Interested in: scientific ML, space/planetary science, remote sensing, astrophysics, signal processing.
 
-CV/Resume: 
-<link>
-
 LinkedIn: 
 https://www.linkedin.com/in/derek-white-1443a763
 
